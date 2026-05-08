@@ -146,6 +146,7 @@ ro.vendor.board.family=f-canoe
 ro.crypto.metadata_init_delete_all_keys.enabled=true
 
 # Display
+persist.sys.enable_display_content_mode_management-override=true
 persist.sys.sf.color_mode=0
 persist.sys.sf.color_saturation=1.0
 ro.vendor.display.sensortype=2
@@ -215,6 +216,8 @@ debug.sf.late.sf.duration=10500000
 debug.sf.predict_hwc_composition_strategy=0
 debug.sf.treat_170m_as_sRGB=1
 debug.sf.use_phase_offsets_as_durations=1
+debug.sf.follower_arbitrary_refresh_rate_selection=true
+debug.sf.follower_display_backpressure=true
 graphics.gpu.profiler.support=true
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
