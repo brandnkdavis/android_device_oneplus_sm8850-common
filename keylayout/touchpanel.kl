@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+key 62    WAKEUP    WAKE
+key 116   POWER     WAKE
+key 142   SLEEP

@@ -29,3 +29,6 @@ firmware_directories /mnt/vendor/persist/display/
 /dev/block/bootdevice/by-name/oplusreserve5    0660    root    system
 /dev/block/sdf5   0660   root     system
 /dev/block/sdf6   0660   root     system
+
+# Touch
+/dev/hbp_core                                  0660    root    system
